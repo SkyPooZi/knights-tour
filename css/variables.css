@@ -1,0 +1,39 @@
+:root {
+  --paper: #efe8d6;
+  --mat: #e8dcc5;
+  --panel: #f5eee2;
+  --panel-edge: rgba(76, 82, 98, 0.22);
+
+  --slate: #4c5262;
+  --slate-dark: #2f3340;
+  --slate-light: #6d7384;
+
+  --ink: #2b2f3d;
+  --muted: #6c7080;
+
+  --orange: #f0a95f;
+  --orange-deep: #e0792b;
+  --orange-ink: #3a210c;
+
+  --sq-light: #ebe0d0;
+  --sq-dark: #7d808a;
+  --gold: #d9c27a;
+
+  --trail: #e0792b;
+  --trail-close: #5a3a22;
+
+  --radius-lg: 16px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+
+  --font-slab: "Roboto Slab", "Rockwell", "Rockwell Nova", Georgia, "Times New Roman", serif;
+  --font-ui: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
+  --font-chess: "Segoe UI Symbol", "Noto Sans Symbols 2", "Apple Symbols", "DejaVu Sans", serif;
+
+  --tex-page: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.0034' numOctaves='2' seed='8' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.62 0 0 0 0 0.48 0 0 0 0 0.28 2.8 0 0 0 -0.9'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0 .15 0 0 0 .15 0 0 0 .15 0 0 0 .15 0 0 0 .15 0 0 0 .15 0'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
+
+  --tex-board: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='640'%3E%3Cfilter id='c' x='0' y='0' width='100%25' height='100%25' color-interpolation-filters='sRGB'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.007' numOctaves='2' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.16 0 0 0 0 0.17 0 0 0 0 0.22 2.8 0 0 0 -0.9'/%3E%3CfeComponentTransfer%3E%3CfeFuncA type='table' tableValues='0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .2 0 0 0 0 .2 0'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23c)'/%3E%3C/svg%3E");
+
+  --corner-star: url("data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 1.5 14.1 9.9 22.5 12 14.1 14.1 12 22.5 9.9 14.1 1.5 12 9.9 9.9Z' fill='none' stroke='%23d9c27a' stroke-width='1.3' stroke-linejoin='round'/%3E%3Cpath d='M12 6 13 11 18 12 13 13 12 18 11 13 6 12 11 11Z' fill='%23d9c27a'/%3E%3C/svg%3E");
+}
